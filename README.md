@@ -13,7 +13,7 @@ I analyse requirements, model payment flows and test banking systems. Edge cases
 ## Building
 
 - **Lilium Bank** — a fictional universal bank, built requirements-first: Python · Bottle · Oracle PL/SQL · Redis · Docker · COBOL, with structured logging, correlation IDs and audit trails.
-- **Nine Lives Bookshelf** — my physical bookshelf, digitised (FastAPI · PostgreSQL · OpenLibrary). Supervised by Lily, a brown-grey tabby.
+- 📚 **[Nine Lives Bookshelf](https://nine-lives-bookshelf.onrender.com)** — my physical bookshelf, digitised: cover-photo recognition, per-user shelves (FastAPI · PostgreSQL · OpenLibrary). Invite-only registration. ([code](https://github.com/sushigotsyntax/nine-lives-bookshelf)) Supervised by Lily, a brown-grey tabby.
 
 ## Working with
 
