@@ -5,8 +5,8 @@ I analyse requirements, model payment flows and test banking systems. Edge cases
 
 ## Live demos
 
-- 🧪 **[QAlytics](https://sushi-labs.onrender.com/qalytics)** — QA analytics & test evidence: JUnit runs, defects and requirements traceability in — an explainable release-readiness gate out. Includes learning notes for new testers.
-- 🔍 **[MXscope](https://sushi-labs.onrender.com/mxscope)** — ISO 20022 MX validator: pain.001/002 · pacs.008/002/009 COV · camt.053/054 — 53 rules, scheme profiles for SEPA / SEPA Instant / SWIFT CBPR+, with every result citing its rulebook.
+- 🧪 **[QAlytics](https://sushi-labs.onrender.com/qalytics)** — QA analytics & test evidence: JUnit runs, defects and requirements traceability in — an explainable release-readiness gate out. Includes learning notes for new testers. ([code](https://github.com/sushigotsyntax/QAlytics))
+- 🔍 **[MXscope](https://sushi-labs.onrender.com/mxscope)** — ISO 20022 MX validator: pain.001/002 · pacs.008/002/009 COV · camt.053/054 — 53 rules, scheme profiles for SEPA / SEPA Instant / SWIFT CBPR+, with every result citing its rulebook. ([code](https://github.com/sushigotsyntax/mxscope))
 - 🌐 **Portfolio:** https://sushigotsyntax.github.io/aka-sushi/ — case studies, knowledge map, and the story so far.
 - 💼 **LinkedIn:** https://www.linkedin.com/in/manvillous
 
